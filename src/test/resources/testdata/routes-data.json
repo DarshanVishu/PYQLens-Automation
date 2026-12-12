@@ -1,0 +1,14 @@
+[
+  {
+    "route": "/",
+    "expectedTitleContains": "PYQLens",
+    "runAccessibilityAudit": true,
+    "wcagTags": ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]
+  },
+  {
+    "route": "/login",
+    "expectedTitleContains": "PYQLens",
+    "runAccessibilityAudit": true,
+    "wcagTags": ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]
+  }
+]

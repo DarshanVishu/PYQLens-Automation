@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="PYQLens WCAG Accessibility Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.pyqlens.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Accessibility Audits">
+        <classes>
+            <class name="com.pyqlens.tests.a11y.AdminAccessibilityAuditTest"/>
+        </classes>
+    </test>
+</suite>

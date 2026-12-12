@@ -1,0 +1,14 @@
+[
+  {
+    "role": "admin",
+    "email": "admin@pyqlens.local",
+    "password": "ChangeMe123!",
+    "valid": true
+  },
+  {
+    "role": "invalid_user",
+    "email": "invalid@pyqlens.local",
+    "password": "WrongPassword!",
+    "valid": false
+  }
+]

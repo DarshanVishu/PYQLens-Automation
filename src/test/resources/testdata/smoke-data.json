@@ -1,0 +1,5 @@
+{
+  "expectedTitleContains": "PYQLens",
+  "runAccessibilityAudit": true,
+  "wcagTags": ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]
+}
