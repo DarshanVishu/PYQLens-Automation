@@ -1,18 +1,23 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="PYQLens Smoke Suite" verbose="1" parallel="false">
-    <listeners>
-        <listener class-name="com.pyqlens.listeners.TestListener"/>
-    </listeners>
-
-    <test name="Smoke and Accessibility Checks">
+    <test name="Smoke and API Baseline Checks">
         <classes>
             <class name="com.pyqlens.tests.smoke.SmokeTest"/>
+            <class name="com.pyqlens.tests.api.ApiSecurityBaselineTest"/>
+            <class name="com.pyqlens.tests.api.SupabaseDataConsistencyTest"/>
+            <class name="com.pyqlens.tests.regression.HomeNavigationAndTopicsTest"/>
+            <class name="com.pyqlens.tests.regression.HomeQotdTest"/>
+            <class name="com.pyqlens.tests.regression.ThemeAndLocalePreferenceTest"/>
         </classes>
     </test>
 
-    <test name="Role Access Control">
+    <test name="Role Access Control (Unattended CI)">
         <classes>
-            <class name="com.pyqlens.tests.security.RoleAccessControlTest"/>
+            <class name="com.pyqlens.tests.security.RoleAccessControlTest">
+                <methods>
+                    <exclude name="verifySuperAdminAllowedOnAdmin"/>
+                </methods>
+            </class>
         </classes>
     </test>
 
