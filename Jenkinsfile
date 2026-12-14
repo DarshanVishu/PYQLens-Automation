@@ -36,9 +36,9 @@ pipeline {
     }
 
     tools {
-        jdk 'JDK21'
-        maven 'Maven'
-    }
+            jdk 'JDK-17'
+            maven 'Maven-3'
+        }
 
     environment {
         CI = 'true'
