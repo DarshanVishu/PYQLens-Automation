@@ -36,7 +36,7 @@ pipeline {
     }
 
     tools {
-        jdk 'JDK21'
+        jdk 'JDK-21'
         maven 'Maven-3'
     }
 
