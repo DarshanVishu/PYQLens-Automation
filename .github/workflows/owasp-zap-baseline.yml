@@ -1,0 +1,28 @@
+name: PYQLens OWASP ZAP Baseline
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_url:
+        description: 'PYQLens Staging URL'
+        required: false
+        type: string
+  schedule:
+    - cron: '0 3 * * 0'
+
+jobs:
+  zap_baseline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run OWASP ZAP Baseline Scan
+        uses: zaproxy/action-baseline@v0.15.0
+        with:
+          target: ${{ inputs.target_url || vars.PYQLENS_STAGING_URL }}
+          rules_file_name: '.zap/rules.tsv'
+          cmd_options: '-a'
+          allow_issue_writing: false
+          fail_action: false
+          artifact_name: 'pyqlens-zap-baseline-report'
